@@ -26,6 +26,25 @@ To understand the fundamentals of Human Activity Recognition (HAR) and learn how
 - Gyroscope
 - Basic HAR Workflow
 
+## 3.1 Sensor Data Understanding
+
+### Accelerometer
+- Measures acceleration and movement.
+- Records movement along X, Y and Z axes.
+- Helps identify movement patterns.
+
+### Gyroscope
+- Measures rotational movement.
+- Records angular velocity along X, Y and Z axes.
+- Helps understand rotation patterns.
+
+### Sensor Data Format
+Sensor readings are collected with timestamps and X, Y and Z axis values.
+
+### Role in Human Activity Recognition
+Sensor data can be used as input for AI models to recognize human activities such as walking and running.
+
+
 ## 4. Basic HAR Workflow
 
 Input Data → Data Preprocessing → Feature Extraction → AI Model → Activity Classification → Output
